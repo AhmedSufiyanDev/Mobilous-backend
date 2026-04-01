@@ -1,0 +1,7 @@
+{
+  "jwtPrivateKey": "app_jwtPrivateKey",
+  "eMailer": {
+    "email": "",
+    "password": ""
+  }
+}

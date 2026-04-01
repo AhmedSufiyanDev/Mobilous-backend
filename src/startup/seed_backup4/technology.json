@@ -1,0 +1,614 @@
+[
+  {
+    "_id": "6482d5fa8cb990e9bb3889b8",
+    "name": "Java Developers",
+    "banner": "java-banner.jpg",
+    "heading1": "Find Experienced Java Developers",
+    "para1": "By selecting from our Java developers’ pool, you can be confident in building top-notch Java applications that are efficient, scalable, and secure.",
+    "heading2": "Java Developers for Hire",
+    "para2": "Enhance your development team by browsing through our pool of talented Java professionals.",
+    "heading3": "Java Developer’s Expertise for Additional Services",
+    "para3": "<p>With vast experience on different projects, these skills are also provided by our Java resources:</p><ol><li>Development of static and dynamic websites</li><li>SpringBoot, SpringCloud and Akka</li><li>CMS development</li><li>E-commerce and OTT website development</li><li>REST and SOAP integrations</li></ol>",
+    "image3": "java-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Offering the most professional Java expertise that won’t disappoint!",
+    "services": [
+      {
+        "title": "Java App Development",
+        "desc": "With a strong grip on Springboot, Springcloud, Spring MVC, Hibernate, and Microservice architecture, our developers are equipped to deliver solutions."
+      },
+      {
+        "title": "App Enhancement",
+        "desc": "Our app enhancement services include updating and maintaining legacy applications that utilize Java in their programming."
+      },
+      {
+        "title": "Integration Solutions",
+        "desc": "We have gained expertise across various technologies and excel in supporting businesses with the implementation of intricate application integrations."
+      },
+      {
+        "title": "Java SaaS and PaaS Development",
+        "desc": "Hire our Java developers for end-to-end services of SaaS application and PaaS including design, implementation, deployment and maintenance."
+      },
+      {
+        "title": "API Integration",
+        "desc": "Our company specializes in delivering tailored Java API development and integration services. Whether you require API integration for your existing applications or are seeking custom API development from scratch, we have you covered."
+      },
+      {
+        "title": "Enterprise App Development",
+        "desc": "With their comprehensive skill set, our talented full-stack Java developers will ensure the successful completion of your product."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c7"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889ba",
+    "name": "PHP/Laravel Developers",
+    "banner": "php-banner.jpg",
+    "heading1": "Find Competent PHP Developers",
+    "para1": "We assist you in recruiting PHP professionals who specialize in implementing secure and robust server-side solutions for all types of web applications.",
+    "heading2": "PHP Developers for Hire",
+    "para2": "Go through our directory of dedicated PHP developers and hire the best one for you!",
+    "heading3": "PHP Developer’s Additional Services",
+    "para3": "<p>With vast experience on different projects, our PHP resources also have expertise in:</p><ol><li>Laravel Development</li><li>Wordpress</li><li>Joomla</li><li>Drupal</li></ol>",
+    "image3": "php-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Offering the most professional PHP services that won’t disappoint!",
+    "services": [
+      {
+        "title": "Custom App Development",
+        "desc": "Our custom application development services are specifically designed to meet your unique business needs and support you in reaching your desired business objectives."
+      },
+      {
+        "title": "CRM Platforms",
+        "desc": "Whether you are seeking to build a new CRM system or upgrade your existing solution, our proficient team of PHP developers is ready to assist you."
+      },
+      {
+        "title": "API Integration",
+        "desc": "We empower your business management, analytics, and marketing capabilities through our comprehensive API integration services, ensuring a seamless end-to-end project experience."
+      },
+      {
+        "title": "PHP Consulting",
+        "desc": "Our PHP developers are committed to providing consultation and guidance to add value to your business through PHP applications."
+      },
+      {
+        "title": "Active Maintenance",
+        "desc": "When you hire PHP developers through us, you can rest assured of safety and timely maintenance, ensuring your software remains up-to-date."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c7"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889bc",
+    "name": "React.js/Vue.js Developers",
+    "banner": "js-banner.jpg",
+    "heading1": "Find Professional React.js/Vue.js Developers",
+    "para1": "With the fast-growing increase in development utilizing JavaScript, hire developers for your specialized projects. Our developers are experienced in React.js and Vue.js.",
+    "heading2": "React.js/Vue.js  Developers for Hire",
+    "para2": "Enhance your development team by browsing through our pool of talented JavaScript professionals.",
+    "heading3": "React.js/Vue.js Developer’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources also have expertise in:</p><ol><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JS/Jquery/Advance JS ES6</li></ol>",
+    "image3": "js-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Offering the most professional JavaScript services that won’t disappoint!",
+    "services": [
+      {
+        "title": "Web Development",
+        "desc": "Web development is at the heart of our expertise from straightforward web applications to robust and dynamic websites, where we take the lead."
+      },
+      {
+        "title": "Frontend Apps",
+        "desc": "We have a competitive edge in delivering frontend applications developed using Vue.js and React.js which enables developers to build complex and feature-rich front-end applications."
+      },
+      {
+        "title": "UI/UX",
+        "desc": "With an expertise in creating immersive and intuitive layouts, we deliver designs that are sure to impress!"
+      },
+      {
+        "title": "Enterprise App Development",
+        "desc": "With our JavaScript development services, we deliver customization and integration tailored to your specific requirements."
+      },
+      {
+        "title": "eCommerce Platforms",
+        "desc": "We help you in building e-commerce platforms that can be quickly developed and are scalable and customizable according to need."
+      },
+      {
+        "title": "Active Maintenance",
+        "desc": "Hiring Javascript developers with us ensures safety and leads to timely maintenance and support to prevent your software from being outdated."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c7"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889be",
+    "name": "Node.js Developers",
+    "banner": "node-banner.jpg",
+    "heading1": "Find Dedicated Node.js Developers",
+    "para1": "For the best user experience and secure apps, hire a Node.js developer and grow your business!",
+    "heading2": "Node.js Developers for Hire",
+    "para2": "Grow and improve your team with a Node.js developer from our pool of talented developers.",
+    "heading3": "Node.js Expertise",
+    "para3": "<p>With vast experience on different projects, our resources also have expertise in:</p><ol><li>Security</li><li>Database Management</li><li>Source Control</li><li>Nest.js and Express.js framework</li></ol>",
+    "image3": "node-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Offering the most reliable and complete Node.js solutions!",
+    "services": [
+      {
+        "title": "CMS Development",
+        "desc": "You can depend on our experience of developing complex CMSs across a wide range of industries."
+      },
+      {
+        "title": "API Development",
+        "desc": "Our team of experts leverages the power of Node.js and MongoDB to create impeccable RESTful APIs that excel in data transfer and deliver outstanding performance."
+      },
+      {
+        "title": "Custom Development",
+        "desc": "Whether you need customizations in the features or different functionalities, our developers can help you achieve your goals."
+      },
+      {
+        "title": "Node.js Microservices",
+        "desc": "With serverless node.js microservices, our development team can deliver better and faster applications."
+      },
+      {
+        "title": "Mobile Development",
+        "desc": "Our competent Node.js developers ensure that your apps are fast, scalable and secure."
+      },
+      {
+        "title": "Consulting and Design",
+        "desc": "You can depend on our Node.js experts to optimize performance, scale and troubleshoot issues."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c7"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889c0",
+    "name": "Angular Developers",
+    "banner": "angular-banner.jpg",
+    "heading1": "Find Competent Angular Developers",
+    "para1": "Unlock the full potential of Angular with our team of experienced developers.",
+    "heading2": "Angular Developers for Hire",
+    "para2": "Browse through our list of talented Angular developers and choose the best fit.",
+    "heading3": "Angular Developer’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources also have expertise in:</p><ol><li>Building scalable and responsive web applications using Angular</li><li>Implementing advanced UI/UX features and animations using Angular</li><li>Integrating Angular with backend technologies such as Node.js or Java for seamless data flow</li><li>Developing cross-platform mobile applications using Angular and frameworks like Ionic or NativeScript</li></ol>",
+    "image3": "angular-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Avail complete range of Angular services!",
+    "services": [
+      {
+        "title": "Front-end Development",
+        "desc": "Our experts specialize in building interactive and responsive user interfaces using HTML, CSS, and JavaScript, combined with Angular's powerful features."
+      },
+      {
+        "title": "RESTful API Integration",
+        "desc": "Hire an Angular developer to integrate Angular applications with RESTful APIs, ensuring efficient communication with back-end systems."
+      },
+      {
+        "title": "Cross-platform Development",
+        "desc": "Our developers can leverage Angular to build cross-platform applications, including desktop, web, and mobile, using frameworks like Electron and Ionic."
+      },
+      {
+        "title": "Component-based Architecture",
+        "desc": "Our Angular developers are skilled at creating modular and reusable components, ensuring scalability and maintainability of Angular applications."
+      },
+      {
+        "title": "Single-Page Applications (SPAs)",
+        "desc": "They have expertise in developing SPAs using Angular, providing smooth and seamless user experiences."
+      },
+      {
+        "title": "Reactive Programming",
+        "desc": "Our developers are proficient in leveraging Angular's reactive programming features, such as RxJS, to handle asynchronous operations and data streams effectively."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c7"
+  },
+
+  {
+    "_id": "6482d5fa8cb990e9bb3889c2",
+    "name": "Android Developers",
+    "banner": "android-banner.jpg",
+    "heading1": "Select the Best Android Developers!",
+    "para1": "You’re in the right place if you’re looking for efficient Android developers to carry out your projects seamlessly!",
+    "heading2": "Android Developers for Hire",
+    "para2": "Hire from our pool of experienced developers, ready to take on any project!",
+    "heading3": "Android Developer’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources also have expertise in:</p><ol><li>Kotlin</li><li>MVC</li><li>KMM</li><li>ROOM</li><li>JetPack Libraries</li><li>Retrofit</li><li>Material UI</li></ol>",
+    "image3": "android-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Let our team manage your full range of Android related requirements",
+    "services": [
+      {
+        "title": "Full-stack App Dev",
+        "desc": "Our comprehensive Android app development team excels at creating mobile applications that are packed with advanced features, seamlessly managing both frontend and backend development."
+      },
+      {
+        "title": "App Upgradation",
+        "desc": "Our Android developers have undergone extensive training in application upgrades, enabling them to update your business application with the latest Android version."
+      },
+      {
+        "title": "Android App Migration",
+        "desc": "Our Android developers develop a modern mobile app and migrate your existing Android applications to another platform for a smooth experience."
+      },
+      {
+        "title": "Custom App Dev",
+        "desc": "Engage our team of Android developers to craft a flawless mobile application that aligns perfectly with your specific requirements and preferences."
+      },
+      {
+        "title": "UI/UX Design",
+        "desc": "Our UI/UX team specializes in creating visually appealing, intuitive, and innovative user interfaces for Android applications."
+      },
+      {
+        "title": "App Consultation",
+        "desc": "For greater transparency, we provide consultations to guide our clients regarding their queries on projects."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c8"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889c4",
+    "name": "iOS Developers",
+    "banner": "ios-banner.jpg",
+    "heading1": "Select the Best iOS Developers",
+    "para1": "Connect with us to hire iOS developers who can create and manage the best apps!",
+    "heading2": "iOS Developers for Hire",
+    "para2": "Hire from our pool of experienced developers, ready to take on any project!",
+    "heading3": "iOS Developer’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources are also proficient  in:</p><ol><li>Fintech services including Open/Close Wallets, Core Banking, VTS, VISA / Mastercard integrations, Contactless Payments,  Apple Pay, GPay, Digital Payments</li><li>Objective-C, Reactor, MVVM, Firebase, Extensions, SPM, Cocoapods, Faastlane</li><li>Management skills including Scrum, Kanban, Agile, offshore product management</li></ol>",
+    "image3": "ios-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Browse through the full range of iOS expertise that we offer!",
+    "services": [
+      {
+        "title": "Custom App Development",
+        "desc": "With a deep understanding of programming languages, our experienced developers create customized solutions for you!"
+      },
+      {
+        "title": "Hybrid App Development",
+        "desc": "We can help you develop cross-platform solutions, so you can expand reach of your products to multiple platforms."
+      },
+      {
+        "title": "Native App Development",
+        "desc": "We have expert iOS developers for hire to build your vision into reality with innovative features and solutions."
+      },
+      {
+        "title": "Full-stack App Development",
+        "desc": "Hire skilled professionals to help you in full-stack development, encompassing both front-end and back-end technologies."
+      },
+      {
+        "title": "UI/UX",
+        "desc": "Want to engage customers with attractive and professional-looking designs for your apps? Hire our developers now!"
+      },
+      {
+        "title": "App Consultation",
+        "desc": "We understand your need to discuss and plan out projects with us, therefore we provide the best consultation when working with our clients!"
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c8"
+  },
+
+  {
+    "_id": "6482d5fa8cb990e9bb3889c6",
+    "name": "UI/UX Professionals",
+    "banner": "uiux-banner.jpg",
+    "heading1": "Connect with UI/UX Professionals",
+    "para1": "With a modern UI/UX design, give your website visitors a visually appealing and immersive experience!",
+    "heading2": "UI/UX Engineers for Hire",
+    "para2": "We have experienced team of UI/UX designers who can help you create modern and professional-looking designs to increase your website’s engagement and traffic.",
+    "heading3": "UI/UX Engineer’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources also specialize in:</p><ol><li>Wireframing</li><li>Interaction Design</li><li>Tools like Figma, Adobe Illustrator, Premiere, Photoshop</li></ol>",
+    "image3": "uiux-image3.png",
+    "service_heading": "Range of Services Offered",
+    "service_para": "We are confident about our talent, quality and accuracy of work. We offer great services to help you start your project with a free consultation.",
+    "services": [
+      {
+        "title": "Responsive website design",
+        "desc": "Our UI/UX designers work diligently to create responsive websites that offer an optimal user experience, across different devices."
+      },
+      {
+        "title": "Mobile App Design",
+        "desc": "We specialize in creating a well-crafted user interface and an intuitive user experience for mobile apps, ensuring that your app not only looks visually appealing but also offers an improved user experience."
+      },
+      {
+        "title": "Animation Design",
+        "desc": "With in-depth knowledge and experience of creative design, our UI/UX experts can bring your ideas to life with captivating animation design."
+      },
+      {
+        "title": "Marketing Communication Design",
+        "desc": "Harness the power of UI/UX to create impactful marketing communication designs that captivate and engage your audience."
+      },
+      {
+        "title": "Outdoor and Print Medium",
+        "desc": "Our competent designers will ensure that they create immersive outdoor and print materials for a lasting impression."
+      },
+      {
+        "title": "Graphics Design",
+        "desc": "Elevate your UI/UX with impactful graphic design that enhances user engagement and delivers a visually captivating experience."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36ca"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889c8",
+    "name": "Graphic Designers",
+    "banner": "graphic-banner.jpg",
+    "heading1": "Looking for Experienced Graphic Designers?",
+    "para1": "Connect with our graphic designers to get unique designs for your business!",
+    "heading2": "Hire our Talented Designers",
+    "para2": "Browse through our pool of creative designers and choose the best according to your requirements!",
+    "heading3": "Graphic Designer’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources also specialize in:</p><ol><li>Logo, posters and thumbnail design</li><li>Interaction Design</li><li>Design tools including Adobe Illustrator, Adobe Photoshop, After Effects, Premiere</li></ol>",
+    "image3": "graphic-image3.png",
+    "service_heading": "Range of Services Offered",
+    "service_para": "We are confident about our talent, quality and accuracy of work. We offer great services to help you start your project with a free consultation.",
+    "services": [
+      {
+        "title": "Animation Design",
+        "desc": "With in-depth knowledge and experience of creative design, our graphic design experts can bring your ideas to life with captivating animation design."
+      },
+      {
+        "title": "Marketing Communication Design",
+        "desc": "Whether you need social media posts or website designs, our designers can provide impactful marketing communication designs that captivate and engage your audience."
+      },
+      {
+        "title": "Outdoor and Print Medium",
+        "desc": "Our competent designers will ensure that they create immersive outdoor and print materials for a lasting impression."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36ca"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889ca",
+    "name": "Video Animators",
+    "banner": "animators-banner.jpg",
+    "heading1": "Looking for professional video animators?",
+    "para1": "Connect with our creative video creators to bring your ideas to life!",
+    "heading2": "Hire our Talented Animators for your team",
+    "para2": "Discover the best video animators who will make your video content stand out among competitors!",
+    "heading3": "Video Animator’s Expertise",
+    "para3": "<p>With vast experience on different projects, our resources are highly proficient  in:</p><ol><li>Design tools like Adobe After Effects, Adobe Photoshop, Adobe Illustrator</li><li>Video editing softwares including  Element 3D (Plug-in AE), Adobe Premiere Pro, Adobe Audition</li></ol>",
+    "image3": "animators-image3.png",
+    "service_heading": "Range of Services Offered",
+    "service_para": "With experience of 3+ years on diverse projects and requirements, video video animators from Mobilos specialize in the following",
+    "services": [
+      {
+        "title": "Motion Graphics",
+        "desc": "Leave it to our animators to utilize a dynamic blend of animated typography, visual effects, and sleek transitions for vibrant storytelling."
+      },
+      {
+        "title": "Non-linear Audio/Video Editing",
+        "desc": "Our video animators weave together scenes, trim timelines and apply effects to create compelling narratives."
+      },
+      {
+        "title": "2D Animation",
+        "desc": "Video artists craft vibrant videos through hand-drawn illustrations, fluid movements, and meticulous timing, resulting in captivating stories."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36ca"
+  },
+
+  {
+    "_id": "6482d5fa8cb990e9bb3889cc",
+    "name": "QA Engineer",
+    "banner": "qa-banner.jpg",
+    "heading1": "Select Top QA Engineers",
+    "para1": "By choosing our QA specialists, you can be confident in quality testing methodologies that ensure the complete quality of your project.",
+    "heading2": "QA Engineers for Hire",
+    "para2": "Browse through our pool of experienced QA professionals!",
+    "heading3": "Quality Assurance Engineer’s  Expertise",
+    "para3": "<p>With vast experience on different projects, our resources are highly proficient  in:</p><ol><li>Automation tools including Selenium, Test Project, BugBug.io</li><li>Testing tools like SQL, Jmeter , Postman and Repeato</li><li>Project management and issue tracking tools like TFS, Redmine, Jira</li></ol>",
+    "image3": "qa-image3.png",
+    "service_heading": "Services Offered",
+    "service_para": "Presenting the range of QA services that we offer!",
+    "services": [
+      {
+        "title": "Security Testing",
+        "desc": "Our team of SQA analysts and testers diligently examines your app to define its specifications and ensure it meets the security expectations of users."
+      },
+      {
+        "title": "Accessibility Testing",
+        "desc": "You can depend on the expertise of our QA engineers to utilize their testing capabilities to make your app accessible."
+      },
+      {
+        "title": "Usability Testing",
+        "desc": "Hire our QA Engineers who have expertise in making your apps user-friendly with a rich experience."
+      },
+      {
+        "title": "Mobile Testing",
+        "desc": "Manual and automatic testers for advanced testing of each mobile app function for a flawless user experience!"
+      },
+      {
+        "title": "Full-cycle Testing",
+        "desc": "We employ skilled testing engineers who conduct comprehensive QA measures, utilizing both manual and automated testing techniques to seamlessly integrate with the development life cycle."
+      },
+      {
+        "title": "Functional Testing",
+        "desc": "Engage our QA engineers to effectively manage application functionalities and user behaviors on your app, ensuring core testing of application accessibility and usability."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36c9"
+  },
+
+  {
+    "_id": "6482d5fa8cb990e9bb3889ce",
+    "name": "Social Media Marketing Experts",
+    "banner": "social-banner.jpg",
+    "heading1": "Work with the best Social Media Experts!",
+    "para1": "Want to create a strong social media presence? Let our experienced SMM experts align your brand’s social media strategy to your goals.",
+    "heading2": "Social Media Experts Available",
+    "para2": "Browse through our pool of talented designers and select the most suitable based on experience and skills!",
+    "heading3": "Social Media Expert’s Forte",
+    "para3": "<p>With vast experience of working on different products and apps, our resources are highly proficient  in:</p><ol><li>Creating comprehensive and relevant social media calendars</li><li>Competitor analysis using SEMRush and social media listening</li><li>Scheduling and planning using tools like Meta Business Suite, Later etc</li><li>Analysing performance metrics and taking data driven desicions</li></ol>",
+    "image3": "social-image3.png",
+    "service_heading": "What We Offer",
+    "service_para": "Our team of talented social media experts are well-versed in latest social media trends, industry practices and relevant tools. Here’s what they have to offer.",
+    "services": [
+      {
+        "title": "Facebook Marketing",
+        "desc": "Our team of SMM experts can truly optimize your brand’s presence on Facebook! Get ready to grow!"
+      },
+      {
+        "title": "Instagram Marketing",
+        "desc": "Being the most popular social media platform in today’s time, we can fully understand your need to create a great online presence on Instagram. Discuss your requirements and let us handle the rest!"
+      },
+      {
+        "title": "Twitter Marketing",
+        "desc": "Want your content to go viral on Twitter? You can depend on us to come up with best ideas for growth in followers and engaging content."
+      },
+      {
+        "title": "YouTube Marketing",
+        "desc": "The most preferred marketing platform for video formats, we can help you reach your goals through our expertise in YouTube Marketing."
+      },
+      {
+        "title": "Linkedin Marketing",
+        "desc": "Want to generate leads, drive sales or want to be known widely on this professional platform? We have the right services for you as our Linkedin professionals expertly handle your brand according to your requirements."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36cb"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889d0",
+    "name": "SEO Experts",
+    "banner": "seo-banner.jpg",
+    "heading1": "Hire top SEO experts!",
+    "para1": "Avail top notch SEO services to rank higher in SERPs and let your business achieve new heights!",
+    "heading2": "SEO Experts Available",
+    "para2": "Our SEO professionals are experienced in developing SEO strategies for different businesses to ensure visibility and growth.",
+    "heading3": "SEO Expert’s Forte",
+    "para3": "<p>With vast experience of working on different products and apps, our resources are highly proficient  in:</p><ol><li>SEO tools like Google Keyword planner, Master keywords etc</li><li>Reporting and analytics</li></ol>",
+    "image3": "seo-image3.png",
+    "service_heading": "Services We Offer",
+    "service_para": "Whatever maybe the objective of your business, our competent SEO experts can offer you the following services to increase your reach.",
+    "services": [
+      {
+        "title": "Keyword Research",
+        "desc": "Our highly skilled SEO professionals possess exceptional expertise, conduct comprehensive market research, utilize a wide range of tools, and identify competitive market keywords to outperform competitors."
+      },
+      {
+        "title": "Competitive Analysis",
+        "desc": "This involves a comprehensive evaluation of your competitors to devise a plan for SEO and get better rankings."
+      },
+      {
+        "title": "SEO Content Strategy",
+        "desc": "The process involves infusion of SEO in content in order to generate more traffic organically. Developing a solid SEO strategy and plan ensures that all marketing content and brand website are optimized to show up in searches to the right customer."
+      },
+      {
+        "title": "On-page and off-page SEO",
+        "desc": "On page SEO strategy ensures that website content, metatags, title, desciptions and images are infused with the right SEO keywords for better traffic whereas off-page SEO ensures that link-building and other marketing efforts are done appropriately to boost the brand in rankings. Our trained experts will perfect these strategies for you!"
+      },
+      {
+        "title": "SEO report and Analytics",
+        "desc": "Growth and performance after implementing SEO strategy is regularly monitored through SEO analytics and an SEO report is provided to clients to ensure transparency and track progress. These analytics help us in analyzing the performance and provide the customer with a true picture of progress."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36cb"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889d2",
+    "name": "PPC/Media Buying Experts",
+    "banner": "ppc-banner.jpg",
+    "heading1": "Hire dedicated PPC experts for increased brand visibility!",
+    "para1": "Our competent PPC experts are experienced in running paid campaigns and have in-depth understanding of different platforms like Facebook and Google ads.",
+    "heading2": "PPC Experts Available",
+    "para2": "Our dedicated media buying professionals can help you set up and run campaigns effectively to meet the objectives of your business with greater brand visibility and user engagement. So hire from our pool of talented resources!",
+    "heading3": "Performance Marketer’s Expertise",
+    "para3": "<p>With vast experience of working on different products and apps, our resources are highly proficient  in:</p><ol><li>Google Ads, Meta ads, Tiktok business</li><li>Reporting and analytics using Google Analytics, Firebase</li><li>Play Console and Tag Manager</li></ol>",
+    "image3": "ppc-image3.png",
+    "service_heading": "Services by PPC Experts",
+    "service_para": "Offering the full range of media buying services so that you always excel with our results-driven approach!",
+    "services": [
+      {
+        "title": "PPC Evaluation",
+        "desc": "Our team is dedicated to thoroughly examining and analyzing the reach of your current PPC campaigns. Additionally, we deliver comprehensive reports that outline the potential of your customers' PPC campaigns."
+      },
+      {
+        "title": "Targeted Paid Campaigns",
+        "desc": "Leverage the expertise of competent PPC experts who specialize in developing customized paid campaigns using the adaptability and scalability of PPC as a highly effective advertising strategy."
+      },
+      {
+        "title": "Ads Management",
+        "desc": "Hire an Adwords expert to help examine your business’s full potential through ad management across different platforms and ad formats."
+      },
+      {
+        "title": "Campaign Performance Analysis",
+        "desc": "Our experts can analyze the analytics of campaigns and optimize it for best performance using their experience and knowledge."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36cb"
+  },
+  {
+    "_id": "6482d5fa8cb990e9bb3889d4",
+    "name": "Copywriting/Content Writers",
+    "banner": "copywriting-banner.jpg",
+    "heading1": "Looking for Competent Content Writers?",
+    "para1": "Our well-qualified and experienced content writers can assist you in creating a wide range of written materials required for internal or external promotions!",
+    "heading2": "Connect with our Content Experts",
+    "para2": "Our content marketing services embrace a practical approach, utilizing personalized and dedicated marketing techniques tailored specifically for your business. Discover the latest trends in content marketing and connect with expert marketers in your vicinity.",
+    "heading3": "Content Writer’s Expertise",
+    "para3": "<p>With vast experience of working on different projects, our resources are highly proficient  in:</p><ol><li>Research and ideation</li><li>Producing relevant materials with SEO infusion</li><li>Aligning all content with SEO strategy</li></ol>",
+    "image3": "copywriting-image3.png",
+    "service_heading": "Content Writers’ Services",
+    "service_para": "Offering the full range of writing services for your internal and external communication needs",
+    "services": [
+      {
+        "title": "Website Content",
+        "desc": "Hire a skilled content specialist for SEO-friendly and customized content for your website pages and landing pages."
+      },
+      {
+        "title": "Marketing Copies",
+        "desc": "Grab attention through the most engaging and attractive marketing copies by our writers."
+      },
+      {
+        "title": "Product desciption Writing",
+        "desc": "Get unique product desciptions that showcase your product in the best possible way. Our service helps you to enhance your customer’s experience."
+      },
+      {
+        "title": "Press Release Writing",
+        "desc": "Engage a content writer to obtain captivating content for your PR campaigns and other newsworthy events. We deliver content that is tailor-made for maximum impact across various platforms."
+      },
+      {
+        "title": "Blog Writing",
+        "desc": "Hire content writers to strengthen your online presence with comprehensive blog posts based on SEO."
+      },
+      {
+        "title": "Newsletter Writing",
+        "desc": "Let us assist you in crafting engaging newsletters that highlight your business developments and boost client engagement, ultimately improving retention rates."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36cb"
+  },
+  {
+    "_id": "6482f3fa9ca340906a8e98ca",
+    "name": "Mobile Games Development",
+    "banner": "game-banner.jpg",
+    "heading1": "Select Dedicated Unity Games Developer",
+    "para1": "Our dedicated and experienced games developers can assist you in developing addictive mobile games from ideation to production.",
+    "heading2": "Find top Game Developers",
+    "para2": "Our highly skilled Unity games developers can create immersive and engaging gaming experiences for mobile game enthusiasts. Discover professionals now!",
+    "heading3": "Game Developerr’s Expertise",
+    "para3": "<p>With vast experience of working on different projects, our resources are highly proficient in:</p><ol><li>Mudbox, Substance Painter, Quixel Mixer, Sandbox VoxEdit, Photoshop, Premier Pro, Character Creator, 3DS Max, After Effects</li><li>Z Brush, Unreal Engine, VRay</li><li>Unity 3D, C, C++, Maya 3D</li></ol>",
+    "image3": "game-image3.png",
+    "service_heading": "Games Developer’s Expertise",
+    "service_para": "Offering the full range of mobile game development services",
+    "services": [
+      {
+        "title": "Full-cycle Game Production",
+        "desc": "Our comprehensive Unity development services cover the entire cycle, encompassing game production and metaverse development. We handle everything from system design, wireframing, prototyping, UX/UI design, and architecture development to API execution, testing, and debugging."
+      },
+      {
+        "title": "Integration Services",
+        "desc": "Our range of manual integration services supports various integrations such as API integrations, webhook integrations, Unity Analytics, Unity Cloud Build, and Unity Multiplayer integrations. These services enable the creation and management of games with utmost simplicity and efficiency."
+      },
+      {
+        "title": "Metaverse Gaming",
+        "desc": "By harnessing the potential of blockchain technology and leveraging the capabilities of Unity development tools, we specialize in creating decentralized 3D metaverse spaces that are customized to meet your unique business requirements."
+      },
+      {
+        "title": "AR/VR-based App Development",
+        "desc": "Through the delivery of extraordinary AR/VR experiences, we specialize in developing immersive applications that offer highly interactive and user-centric environments."
+      },
+      {
+        "title": "2D and 3D Gaming",
+        "desc": "Leveraging the capabilities of Unity development tools, our proficient game developers create immersive 2D and 3D games that deliver captivating experiences across a wide range of devices and platforms."
+      }
+    ],
+    "department_id": "64817259d99510a91c0e36cc"
+  }
+]

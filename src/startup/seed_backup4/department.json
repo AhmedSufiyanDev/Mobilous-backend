@@ -1,0 +1,33 @@
+[
+    {
+        "_id": "64817259d99510a91c0e36c7",
+        "name": "Web Developers",
+        "status": 1
+    },
+    {
+        "_id": "64817259d99510a91c0e36c8",
+        "name": "Mobile App Developers",
+        "status": 1
+    },
+    {
+        "_id": "64817259d99510a91c0e36c9",
+        "name": "Quality Assurance Engineers",
+        "status": 1
+    },
+    {
+        "_id": "64817259d99510a91c0e36ca",
+        "name": "Creatives & Design",
+        "status": 1
+    },
+    {
+        "_id": "64817259d99510a91c0e36cb",
+        "name": "Marketing",
+        "status": 1
+    },
+    {
+        "_id": "64817259d99510a91c0e36cc",
+        "name": "Mobile Games Developer(Unity)",
+        "status": 1
+    }
+    
+]
